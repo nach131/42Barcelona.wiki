@@ -1,2 +1,2 @@
-1.[Intro]
-2.[Minitalk]
+1. [Intro](./Home.md)
+2. [Minitalk](/Minitalk/Home.md)
