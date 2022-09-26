@@ -3,4 +3,4 @@
 	url = https://github.com/nach131/minitalk.wiki.git
 [submodule "Minitalk"]
 	path = Minitalk
-	url = https://github.com/nach131/minitalk.wiki.git
+	url = git@github.com:nach131/minitalk.wiki.git
