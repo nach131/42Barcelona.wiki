@@ -1,0 +1,6 @@
+[submodule "minitalk.wiki"]
+	path = minitalk.wiki
+	url = https://github.com/nach131/minitalk.wiki.git
+[submodule "Minitalk"]
+	path = Minitalk
+	url = https://github.com/nach131/minitalk.wiki.git
